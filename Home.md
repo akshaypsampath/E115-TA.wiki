@@ -9,7 +9,7 @@ Xcode
 
 Once you have successfully created a new C++ project and a source cpp file in that project, copy the following code into your cpp file:
 
-'#include<iostream>
+``#include<iostream>
 using namespace std;
 
 int main()
@@ -18,4 +18,4 @@ int main()
 
 	system("pause");//ONLY IF YOU ARE USING VISUAL STUDIO. OTHERWISE, COMMENT THIS LINE OUT
 	return 0;
-}'
+}
