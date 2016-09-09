@@ -1,5 +1,10 @@
 Welcome to the E115-TA wiki for Akshay Sampath!
 
+
+Section LL (Friday 9am): Please add your info to the Class Roster!
+Follow this link: https://docs.google.com/a/stevens.edu/spreadsheets/d/1xULhp7ZtHB31k1W_yU8oAtoVqOLBamubXURmuVqg7cE/edit?usp=sharing
+
+
 For Windows:
 Microsoft Visual Studio
 Netbeans
